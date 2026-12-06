@@ -22,8 +22,8 @@ def main():
     os.makedirs("temp", exist_ok=True)
     
     # 下载IPv4和IPv6列表
-    ipv4_url = "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china.txt"
-    ipv6_url = "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china6.txt"
+    ipv4_url = "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china-rir.txt"
+    ipv6_url = "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china-rir6.txt"
     
     ipv4_file = "temp/china.txt"
     ipv6_file = "temp/china6.txt"
